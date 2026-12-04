@@ -1,12 +1,9 @@
 // SPDX-License-Identifier: WTFPL
 // Copyright 2025 rtldg <rtldg@protonmail.com>
 
-use std::{
-	cmp::Ordering,
-	collections::{BTreeMap, HashMap},
-};
+use std::collections::{BTreeMap, HashMap};
 
-use jiff::{SpanRelativeTo, Timestamp, ToSpan, civil::DateTime, tz::TimeZone};
+use jiff::{Timestamp, civil::DateTime};
 use serde::{Deserialize, Serialize};
 
 use crate::{BspHash, Bsps, SETTINGS, hash_to_hex, hex_to_hash};
@@ -60,18 +57,24 @@ pub(crate) fn run(bsps: Option<&Bsps>) -> anyhow::Result<()> {
 	for (hash, (new_mod, new_create)) in new_maps {
 		if let Some((orig_mod, orig_create)) = timestamps.get(&hash) {
 			// dogshit to stop clobbering tens-of-thousands of rows because jiff & python format microseconds differently
-			if (new_mod.to_zoned(TimeZone::UTC).datetime() - orig_mod.parse::<DateTime>()?)
-				.abs()
-				.compare((2.seconds(), SpanRelativeTo::days_are_24_hours()))?
-				== Ordering::Less
+			if (new_mod
+				- orig_mod
+					.parse::<DateTime>()?
+					.to_zoned_datetime(jiff::tz::TimeZone::UTC)?
+					.timestamp())
+			.abs()
+			.gt(&jiff::SignedDuration::from_secs(2))
 			{
 				continue;
 			}
 			// moving files to different drives blew up my creation timestamps :^)
-			if (new_create.to_zoned(TimeZone::UTC).datetime() - orig_create.parse::<DateTime>()?)
-				.abs()
-				.compare((2.seconds(), SpanRelativeTo::days_are_24_hours()))?
-				== Ordering::Greater
+			if (new_create
+				- orig_create
+					.parse::<DateTime>()?
+					.to_zoned_datetime(jiff::tz::TimeZone::UTC)?
+					.timestamp())
+			.abs()
+			.gt(&jiff::SignedDuration::from_secs(2))
 			{
 				continue;
 			}

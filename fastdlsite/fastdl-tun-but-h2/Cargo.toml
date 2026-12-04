@@ -9,7 +9,7 @@ lto = true
 [dependencies]
 anyhow = { version = "1", features = ["backtrace"] }
 axum = { version = "0.8", features = ["http2", "macros"] }
-jiff = "0.2"
+jiff = "1"
 sqlx = { version = "0.9.0", features = ["runtime-tokio", "sqlite", "derive"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["float_roundtrip"] }
@@ -19,7 +19,7 @@ tower-http = { version = "0.7", features = ["cors", "fs", "sensitive-headers", "
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 tracing = { version = "0.1", features = ["log"] }
 http = "1.4"
-axum-server = { version = "0.8", features = ["tls-rustls"] }
+axum-server = { version = "0.9", features = ["tls-rustls"] }
 rcgen = { version = "0.14", features = ["crypto"] }
 rustls = "0.23"
 tap = "1"
