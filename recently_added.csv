@@ -1,4 +1,5 @@
 mapname,filesize,filesize_bz2,sha1,note,recently_added_note,datetime
+cs_manoir,63547612,30019304,20d18d1613aa9f6f65f1c6513970dfcd715e4088,698714_1920404_cs_manoir_v20.zip/cs_manoir V2.0/maps/cs_manoir.bsp,automated upload,2026-12-05 17:24
 cs_mazekillbox,881672,368268,0f16fe704105b267283d5c4ecb5105defe8720ab,751384_1920347_cs_mazekillbox.zip/cs_mazekillbox/maps/cs_mazekillbox.bsp,automated upload,2026-12-05 16:28
 ze_psykopat_v2_1b_fix2,87120941,79714458,0e76f3dfc2bc939e6be69e417579bd2c7579e7a2,594256_1915908_ze_psykopat_v2_1b_fix2.rar/ze_psykopat_v2_1b_fix2.bsp,automated upload,2026-12-02 22:21
 ze_psykopat_v2_1b_fix,84808237,77431282,8b7f25ae5524d15bf4c0e0c3adea1fe7ce5ae10e,594256_1915726_ze_psykopat_v2_1b_fix.rar/ze_psykopat_v2_1b_fix.bsp,automated upload,2026-12-02 20:23
@@ -378,7 +379,6 @@ bhop_weed_reset,6038294,1614593,9547837c6865ba430020c2a4d5df8c4370f181bc,700223_
 ze_surf_lemaga_v0_1,38432100,9317447,487ef3cf12ce71b1a86135a69086fa4f37daf2fd,700085_1772692_ze_surf_lemaga_v0_1.zip/ze_surf_lemaga_v0_1.bsp,automated upload,2026-08-03 12:36
 de_province_ea1,7830977,2880434,3a532f98212d4426287c9d88d09e56a985644bfe,503967_1772521_de_province_ea1.zip/de_province_ea1/maps/de_province_ea1.bsp,automated upload,2026-08-03 06:08
 bhop_bfur_supermini_v2,11020171,2656957,475d4d677ab233930475c57957569c2472bc5043,700009_1772426_bhop_bfur_supermini_v2.zip/bhop_bfur_supermini_v2.bsp,automated upload,2026-08-03 03:53
-cs_manoir,33466820,13042250,1810522f11f71cde4de4e72f8f4e133cae75ae65,698714_1772189_cs_manoir_c7c64.zip/cs_manoir V1.1.8/maps/cs_manoir.bsp,automated upload,2026-08-02 22:09
 de_province_(7-31-2026)_env_art,6994448,2784163,26d49a8e394fc661fb7c0137a1b3ac7fffa3bba2,503967_1770652_province_playtest_file.zip/de_province_(7-31-2026)_env_art.bsp,automated upload,2026-08-01 06:03
 bhop_vse_krivoe,28998643,9926886,9cfb776aaf6f9661824ff7f1a5d11ebf62d825b9,699260_1770055_bhop_vse_krivoe.zip/bhop_vse_krivoe.bsp,automated upload,2026-07-31 20:13
 bhop_dungeon_2,79185057,79357238,cef255ce8300ba253b59a7f170379409cb2fc9f6,699123_1769573_bhop_dungeon_2.zip/bhop_dungeon_2.bsp,automated upload,2026-07-31 09:33
