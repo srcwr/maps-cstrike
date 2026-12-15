@@ -35,7 +35,7 @@ glob = "0.3.2"
 html-escape = "0.3"
 idna_adapter = { version = "=1.0.0", optional = true } # we can trim down on unicode bullshit with this...
 indoc = "2"
-itertools = "0.15.0"
+itertools = "0.16.0"
 jiff = { version = "1", features = ["serde"] }
 md-5 = "0.11"
 #memmap2 = "0.9.5"
