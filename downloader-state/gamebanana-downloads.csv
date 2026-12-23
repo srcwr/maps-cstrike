@@ -45551,6 +45551,7 @@ modid,downloadid,filename,downloaded,processed
 662936,1782705,de_vertigo_csbeta-final_-mapsrc.7z,1,1
 663026,1655973,de_port_recon.zip,1,1
 663026,1656417,de_port_recon_2ec5a.zip,1,1
+663026,1950875,de_port_recon_v1.zip,1,1
 663028,1655986,bhop_mentor.zip,1,1
 663055,1656059,bhop_karma_574d6.zip,1,1
 663182,1656512,counterstrikes.zip,1,1
@@ -46389,6 +46390,7 @@ modid,downloadid,filename,downloaded,processed
 758537,1940085,bhop_4bob.zip,1,1
 758537,1941648,bhop_4bob_1ca38.zip,1,1
 758692,1940451,de_tides_recon.zip,1,1
+758692,1950798,de_tides_recon_v1a.zip,1,1
 758794,1940796,bhop_inspiration.zip,1,1
 758794,1941493,bhop_inspiration_b4d92.zip,1,1
 759008,1941488,bhop_4krako.zip,1,1
@@ -46408,3 +46410,5 @@ modid,downloadid,filename,downloaded,processed
 761256,1947904,maps_2acba.rar,1,1
 761692,1949232,aim_container_usp.zip,1,1
 761770,1949403,aidi_but_horrible.zip,1,1
+761770,1950756,aidi_but_horrible_buyzone_.zip,1,1
+762244,1950819,de_poucin_v1.zip,1,1
