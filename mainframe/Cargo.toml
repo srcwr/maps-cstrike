@@ -39,8 +39,7 @@ itertools = "0.16.0"
 jiff = { version = "1", features = ["serde"] }
 md-5 = "0.11"
 #memmap2 = "0.9.5"
-mimalloc = "0.1.46"
-libmimalloc-sys = { version = "*", features = ["extended"] }
+mimalloc = { version = "3.7.3", features = ["override"] }
 rand = "0.10"
 rayon = "1.10.0"
 regex = "1.11.1"

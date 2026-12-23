@@ -583,19 +583,6 @@ pub(crate) async fn run(provider: AutodlProviders) -> anyhow::Result<()> {
 		}
 
 		control = LoopControl::Restart(SETTINGS.gb_wait_time_for_looping);
-
-		// some bullshit to stop eating so much memory...
-		let mut memory_set = JoinSet::new();
-		for _ in 0..std::thread::available_parallelism()?.get() * 2 {
-			memory_set.spawn_blocking(|| unsafe {
-				std::thread::sleep(Duration::from_secs(1));
-				libmimalloc_sys::mi_collect(true);
-			});
-		}
-		let _ = memory_set.join_all().await;
-		unsafe {
-			libmimalloc_sys::mi_collect(true);
-		}
 	}
 }
 
